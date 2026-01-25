@@ -1,0 +1,45 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+
+}
+
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family:"Poppins", sans-serif;
+}
+
+body {
+  padding: 30px;
+}
+
+.link {
+  border: none;
+  color: #27272c;
+  font-size: 0.9em;
+  z-index: 2;
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  border-radius: 8px;
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  background-color: #e7e7ee;
+  padding: 10px 15px;
+  text-decoration: none;
+}
+
+.link svg {
+  width: 18px;
+  height: 18px;
+}
+
+.link:hover {
+  text-decoration: underline;
+}
