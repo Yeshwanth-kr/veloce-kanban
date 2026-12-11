@@ -2,6 +2,24 @@
   "name": "veloce-kanban",
   "private": true,
   "version": "0.0.0",
+  "description": "Fast, accessible Kanban task and workflow management board built with React, TypeScript, Zustand, and dnd-kit.",
+  "homepage": "https://veloce.yeshwanth.net",
+  "author": "V Yeshwanth Krishna",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Yeshwanth-kr/veloce-kanban"
+  },
+  "keywords": [
+    "kanban-board",
+    "task-management",
+    "productivity",
+    "react",
+    "typescript",
+    "vite",
+    "tailwindcss",
+    "zustand",
+    "dnd-kit"
+  ],
   "type": "module",
   "scripts": {
     "dev": "vite",
