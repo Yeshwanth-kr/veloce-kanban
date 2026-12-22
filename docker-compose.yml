@@ -1,0 +1,7 @@
+services:
+  veloce-kanban:
+    build: .
+    container_name: veloce-kanban
+    ports:
+      - "8080:80"
+    restart: unless-stopped

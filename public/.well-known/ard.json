@@ -1,0 +1,15 @@
+{
+  "entries": [
+    {
+      "identifier": "urn:air:veloce.yeshwanth.net:llms",
+      "displayName": "Veloce Kanban Documentation (llms.txt)",
+      "type": "text/markdown",
+      "url": "https://veloce.yeshwanth.net/llms.txt",
+      "representativeQueries": [
+        "What is Veloce Kanban?",
+        "Where is the live Kanban board demo?",
+        "Where is the source code for veloce.yeshwanth.net?"
+      ]
+    }
+  ]
+}

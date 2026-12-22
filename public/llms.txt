@@ -1,0 +1,14 @@
+# Veloce Kanban
+
+> Interactive drag-and-drop Kanban board built with React, TypeScript, Vite, and Tailwind CSS.
+
+## Key Links
+- [Live App](https://veloce.yeshwanth.net/)
+- [Source Code](https://github.com/Yeshwanth-kr/veloce-kanban)
+- [Author Portfolio](https://yeshwanth.net/)
+- [ARD Manifest](https://veloce.yeshwanth.net/.well-known/ard.json)
+
+## Features
+- Create, edit, and delete Kanban columns (containers) and task cards (items)
+- Smooth drag-and-drop reordering across containers
+- Modal-based editing with validation and client-side state management
