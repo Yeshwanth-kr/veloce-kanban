@@ -30,11 +30,11 @@ export function Button({
 
   const fullWidthClass = fullWidth ? "w-full text-center" : "";
   const bgLightClass = bgLight
-    ? "bg-indigo-100 hover:bg-indigo-200 text-indigo-600 hover:text-indigo-800"
+    ? "bg-indigo-100 hover:bg-indigo-200 text-indigo-700 hover:text-indigo-900"
     : "";
 
   const variantClasses = {
-    default: "bg-indigo-500 text-white hover:bg-indigo-600",
+    default: "bg-indigo-700 text-white hover:bg-indigo-800",
     destructive: "bg-red-600 text-white hover:bg-red-700",
     outline: "border border-slate-300 bg-white hover:bg-slate-100",
     secondary: "bg-slate-700 text-white hover:bg-slate-800",
