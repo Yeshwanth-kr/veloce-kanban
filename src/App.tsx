@@ -247,14 +247,14 @@ export default function App() {
           </div>
         </div>
       </Modal>
-      <div className="flex items-center justify-between gap-y-2">
+      <header className="flex items-center justify-between gap-y-2">
         <h1 className="text-gray-800 text-xl md:text-3xl font-bold">Veloce</h1>
         <Button
           onClick={() => setShowAddContainerModal(true)}
           label="Add Container"
         />
-      </div>
-      <div className="mt-10">
+      </header>
+      <main className="mt-10">
         <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
           <DndContext
             sensors={sensors}
@@ -335,11 +335,12 @@ export default function App() {
             </DragOverlay>
           </DndContext>
         </div>
-      </div>
+      </main>
       <a
         className="link"
         href="https://github.com/Yeshwanth-kr"
         target="_blank"
+        rel="noopener noreferrer"
       >
         <FiGithub />
         Created by Yeshwanth
