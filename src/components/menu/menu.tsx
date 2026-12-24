@@ -16,13 +16,11 @@ export default function Menu({
   onDelete,
   extraTop = false,
 }: MenuProps) {
-  const desktopModalRef = useRef<HTMLDivElement>(null);
+  const desktopModalRef = useRef<HTMLDivElement | null>(null);
 
   const onKeyDown = useCallback(
     (event: KeyboardEvent) => {
-      if (event.key === "Escape") {
-        setMenuOpen(false);
-      }
+      if (event.key === "Escape") setMenuOpen(false);
     },
     [setMenuOpen]
   );
@@ -66,7 +64,7 @@ export default function Menu({
             className="block border-b w-full text-left px-4 py-2 text-slate-700 hover:bg-slate-50 rounded-t-md"
             onClick={() => {
               setMenuOpen(false);
-              if (onEdit) onEdit();
+              onEdit?.();
             }}
           >
             Edit
@@ -75,7 +73,7 @@ export default function Menu({
             className="block w-full text-left px-4 py-2 text-red-600 hover:bg-slate-50 rounded-b-md"
             onClick={() => {
               setMenuOpen(false);
-              if (onDelete) onDelete();
+              onDelete?.();
             }}
           >
             Delete

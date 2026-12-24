@@ -2,12 +2,12 @@ import { useCallback, useEffect, useRef } from "react";
 import { AnimatePresence, motion } from "framer-motion";
 import FocusTrap from "focus-trap-react";
 import clsx from "clsx";
-import React from "react";
+import type { MouseEvent, ReactNode } from "react";
 
 interface ModalProps {
   showModal: boolean;
   containerClasses?: string;
-  children: React.ReactNode;
+  children: ReactNode;
   setShowModal: (value: boolean) => void;
 }
 
@@ -17,12 +17,11 @@ export default function Modal({
   setShowModal,
   containerClasses,
 }: ModalProps) {
-  const desktopModalRef = useRef(null);
+  const desktopModalRef = useRef<HTMLDivElement | null>(null);
+
   const onKeyDown = useCallback(
-    (e: KeyboardEvent) => {
-      if (e.key === "Escape") {
-        setShowModal(false);
-      }
+    (event: KeyboardEvent) => {
+      if (event.key === "Escape") setShowModal(false);
     },
     [setShowModal]
   );
@@ -31,6 +30,12 @@ export default function Modal({
     document.addEventListener("keydown", onKeyDown);
     return () => document.removeEventListener("keydown", onKeyDown);
   }, [onKeyDown]);
+
+  const handleOverlayMouseDown = (event: MouseEvent<HTMLDivElement>) => {
+    if (event.target === event.currentTarget) {
+      setShowModal(false);
+    }
+  };
 
   return (
     <AnimatePresence>
@@ -43,16 +48,12 @@ export default function Modal({
               initial={{ scale: 0.95, opacity: 0 }}
               animate={{ scale: 1, opacity: 1 }}
               exit={{ scale: 0.95, opacity: 0 }}
-              onMouseDown={(e) => {
-                if (desktopModalRef.current === e.target) {
-                  setShowModal(false);
-                }
-              }}
+              onMouseDown={handleOverlayMouseDown}
               className="fixed inset-0 z-40 min-h-screen items-center justify-center flex"
             >
               <div
                 className={clsx(
-                  `mx-3 overflow relative w-full max-w-lg transform rounded-lg border border-gray-300 bg-white p-6 text-left shadow-xl transition-all`,
+                  "mx-3 overflow relative w-full max-w-lg transform rounded-lg border border-gray-300 bg-white p-6 text-left shadow-xl transition-all",
                   containerClasses
                 )}
               >
@@ -60,6 +61,7 @@ export default function Modal({
               </div>
             </motion.div>
           </FocusTrap>
+
           <motion.div
             key="desktop-backdrop"
             className="fixed inset-0 z-30 bg-gray-500 bg-opacity-10 backdrop-blur"
