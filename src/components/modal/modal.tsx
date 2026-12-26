@@ -64,7 +64,7 @@ export default function Modal({
 
           <motion.div
             key="desktop-backdrop"
-            className="fixed inset-0 z-30 bg-gray-500 bg-opacity-10 backdrop-blur"
+            className="fixed inset-0 z-30 bg-gray-500/10 backdrop-blur-sm"
             initial={{ opacity: 0 }}
             animate={{ opacity: 1 }}
             exit={{ opacity: 0 }}

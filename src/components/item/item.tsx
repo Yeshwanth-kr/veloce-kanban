@@ -35,7 +35,7 @@ export function Items({ id, title, onEdit }: ItemsType) {
         transform: CSS.Translate.toString(transform),
       }}
       className={clsx(
-        "bg-white shadow rounded-md w-full border border-slate-200 hover:border-gray-200 flex relative items-start p-3",
+        "bg-white shadow-sm rounded-md w-full border border-slate-200 hover:border-gray-200 flex relative items-start p-3",
         isDragging && "opacity-50"
       )}
     >

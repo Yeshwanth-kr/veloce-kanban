@@ -33,8 +33,8 @@ export function Input({
       value={value}
       placeholder={placeholder}
       onChange={onChange}
-      className={`border p-2 w-full rounded md:rounded-md outline-none ${
-        shadow ? "shadow" : ""
+      className={`border p-2 w-full rounded-sm md:rounded-md outline-hidden ${
+        shadow ? "shadow-sm" : ""
       } text-xs  md:text-sm `}
     />
   );
