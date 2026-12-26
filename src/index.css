@@ -1,45 +1,57 @@
-@tailwind base;
-@tailwind components;
-@tailwind utilities;
+@import "tailwindcss";
 
-:root {
+@layer base {
+  /* Keep the v3 border color and button cursor */
+  *,
+  ::before,
+  ::after {
+    border-color: var(--color-gray-200, currentColor);
+  }
 
-}
+  button:not(:disabled),
+  [role="button"]:not(:disabled) {
+    cursor: pointer;
+  }
+
+  :root {
+
+  }
 
 
-* {
-  margin: 0;
-  padding: 0;
-  box-sizing: border-box;
-  font-family:"Poppins", sans-serif;
-}
+  * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family:"Poppins", sans-serif;
+  }
 
-body {
-  padding: 30px;
-}
+  body {
+    padding: 30px;
+  }
 
-.link {
-  border: none;
-  color: #27272c;
-  font-size: 0.9em;
-  z-index: 2;
-  position: fixed;
-  bottom: 20px;
-  right: 20px;
-  border-radius: 8px;
-  display: flex;
-  gap: 8px;
-  align-items: center;
-  background-color: #e7e7ee;
-  padding: 10px 15px;
-  text-decoration: none;
-}
+  .link {
+    border: none;
+    color: #27272c;
+    font-size: 0.9em;
+    z-index: 2;
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    border-radius: 8px;
+    display: flex;
+    gap: 8px;
+    align-items: center;
+    background-color: #e7e7ee;
+    padding: 10px 15px;
+    text-decoration: none;
+  }
 
-.link svg {
-  width: 18px;
-  height: 18px;
-}
+  .link svg {
+    width: 18px;
+    height: 18px;
+  }
 
-.link:hover {
-  text-decoration: underline;
+  .link:hover {
+    text-decoration: underline;
+  }
 }

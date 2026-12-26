@@ -26,7 +26,7 @@ export function Button({
   icon: Icon,
 }: ButtonProps) {
   const baseClasses =
-    "flex items-center justify-center gap-3 rounded md:rounded-md text-xs font-bold md:text-sm md:font-medium ring-offset-background transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:pointer-events-none disabled:opacity-50 py-2 px-3 md:px-4 md:py-2";
+    "flex items-center justify-center gap-3 rounded-sm md:rounded-md text-xs font-bold md:text-sm md:font-medium ring-offset-background transition-colors focus-visible:outline-hidden focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:pointer-events-none disabled:opacity-50 py-2 px-3 md:px-4 md:py-2";
 
   const fullWidthClass = fullWidth ? "w-full text-center" : "";
   const bgLightClass = bgLight
